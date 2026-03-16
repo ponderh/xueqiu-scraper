@@ -1,0 +1,40 @@
+# 雪球爬虫配置文件
+
+# 爬虫设置
+crawler:
+  # 浏览器模式: true=无头模式, false=可视化模式
+  headless: true
+  # 页面加载超时(毫秒)
+  timeout: 30000
+  # 请求间隔(秒)，用于避免被反爬
+  request_delay: 2
+  # 滚动加载次数
+  scroll_count: 3
+
+# Cookies设置
+cookies:
+  # Cookies文件路径
+  path: cookies.json
+  # 是否自动保存cookies
+  auto_save: true
+
+# 报告设置
+report:
+  # 输出目录
+  output_dir: output
+  # 默认文件名模板
+  filename_template: "report_{date}.txt"
+  # 报告标题
+  title: null  # null表示自动生成
+
+# 日志设置
+logging:
+  # 日志级别: DEBUG, INFO, WARNING, ERROR
+  level: INFO
+  # 是否输出到文件
+  file: false
+  # 日志文件路径
+  file_path: logs/scraper.log
+
+# 用户代理
+user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
